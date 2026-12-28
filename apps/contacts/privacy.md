@@ -3,8 +3,8 @@ title: Privacy Policy
 ---
 # Privacy Policy
 
-**App:** Contacts to Excel & Labels
-**Developer:** Apps bakery, MB, Lithuania
+**App:** Contacts to Excel & Labels\
+**Developer:** Apps bakery, MB, Lithuania\
 **Last updated:** December 28, 2026
 
 ## Your contacts
