@@ -9,7 +9,7 @@ title: Privacy Policy
 
 ## Your contacts
 
-The app reads your contacts only after you allow it, and only to create the file or labels you ask for. This happens on your iPhone. Your contacts are not sent to us or to anyone else, and we cannot see them.
+The app reads your contacts only after you allow it, and only to create the file or labels you ask for. This happens on your iPhone or iPad. Your contacts are not sent to us or to anyone else, and we cannot see them.
 
 You choose where each exported file goes when you save or share it. After that, the service you chose handles the file under its own policy.
 
@@ -27,7 +27,7 @@ If you write to us, we receive your email address and message. We use them only 
 
 ## Your choices
 
-You can change or remove contact access at any time in Settings on your iPhone. You can ask us to show, correct or delete your support messages. People in the EU can also complain to their data protection authority. In Lithuania this is the [State Data Protection Inspectorate](https://vdai.lrv.lt).
+You can change or remove contact access at any time in Settings on your iPhone or iPad. You can ask us to show, correct or delete your support messages. People in the EU can also complain to their data protection authority. In Lithuania this is the [State Data Protection Inspectorate](https://vdai.lrv.lt).
 
 ## Changes
 

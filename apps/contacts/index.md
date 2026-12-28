@@ -3,7 +3,7 @@ title: Contacts to Excel & Labels
 ---
 # Contacts to Excel & Labels: Support
 
-Need help? Write to [appsbakery.dev@gmail.com](mailto:appsbakery.dev@gmail.com). Please include your iPhone model and iOS version. Do not send your contact file.
+Need help? Write to [appsbakery.dev@gmail.com](mailto:appsbakery.dev@gmail.com). Please include your iPhone or iPad model and its iOS or iPadOS version. Do not send your contact file.
 
 ## Common questions
 
@@ -13,7 +13,7 @@ You may have given access to selected contacts only. Open Settings, find the app
 **ZIP codes lose their first zero when I open a CSV file.**
 Excel changes numbers when it opens CSV files. Export an Excel (.xlsx) file instead.
 
-**I bought Pro on another iPhone.**
+**I bought Pro on another iPhone or iPad.**
 Open the purchase screen and tap Restore. Use the same Apple Account.
 
 **How do I get a refund?**
