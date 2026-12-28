@@ -19,4 +19,4 @@ Open the purchase screen and tap Restore. Use the same Apple Account.
 **How do I get a refund?**
 Apple handles all payments. Request a refund at [reportaproblem.apple.com](https://reportaproblem.apple.com).
 
-[Privacy Policy](privacy) | [Terms of Use](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)
+[Privacy Policy](privacy) · [Terms of Use](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)
